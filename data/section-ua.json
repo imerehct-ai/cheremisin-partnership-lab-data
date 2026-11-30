@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-11-30",
  "lang": "ua",
  "hub": {
   "ru": "temy",
@@ -163,6 +163,29 @@
   }
  },
  "materials": {
+  "blog-peresmotr-partnerskoj-dogovorennosti-pochemu-partneram-vazhno-dogovoritsya-peredogovoritsya": {
+   "d": "2026-11-30",
+   "k": "article",
+   "f": "article",
+   "l": "ua",
+   "t": [
+    "partnership-agreement",
+    "partner-expectations",
+    "data-and-research"
+   ],
+   "title": "Чому партнерам важливо заздалегідь домовитися про перегляд домовленостей?",
+   "text": "Усього передбачити не можна, тому партнери заздалегідь визначають дату або подію, коли повертаються до домовленостей і перепідписують їх. В експерименті 2011 року продавці надавали якісний продукт у 94 % випадків за фіксованої ціни і в 75 % за ціни, нижчої за очікувану.",
+   "links": [
+    [
+     "blog",
+     "https://cheremisin.partners/ua/statti/pereglyad-partnerskoyi-domovlenosti-chomu-partneram-vazhlivo-domovitisya-peredomovitisya/"
+    ],
+    [
+     "telegram",
+     "https://t.me/cheremisin_partnership_lab/283"
+    ]
+   ]
+  },
   "blog-dokumenty-est-konflikty-ostayutsya-chto-pokazali-60-let-issledovanij": {
    "d": "2026-11-24",
    "k": "article",

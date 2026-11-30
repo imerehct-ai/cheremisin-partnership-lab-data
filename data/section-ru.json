@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-11-30",
  "lang": "ru",
  "hub": {
   "ru": "temy",
@@ -163,6 +163,29 @@
   }
  },
  "materials": {
+  "blog-peresmotr-partnerskoj-dogovorennosti-pochemu-partneram-vazhno-dogovoritsya-peredogovoritsya": {
+   "d": "2026-11-30",
+   "k": "article",
+   "f": "article",
+   "l": "ua",
+   "t": [
+    "partnership-agreement",
+    "partner-expectations",
+    "data-and-research"
+   ],
+   "title": "Почему партнерам важно заранее договориться о пересмотре договоренностей?",
+   "text": "Всего предусмотреть нельзя, поэтому партнеры заранее назначают дату или событие, когда возвращаются к договоренностям и переподписывают их. В эксперименте 2011 года продавцы давали качественный продукт в 94 % случаев при фиксированной цене и в 75 % при цене ниже ожидаемой.",
+   "links": [
+    [
+     "blog",
+     "https://cheremisin.partners/stati/peresmotr-partnerskoj-dogovorennosti-pochemu-partneram-vazhno-dogovoritsya-peredogovoritsya/"
+    ],
+    [
+     "telegram",
+     "https://t.me/cheremisin_partnership_lab/283"
+    ]
+   ]
+  },
   "blog-dokumenty-est-konflikty-ostayutsya-chto-pokazali-60-let-issledovanij": {
    "d": "2026-11-24",
    "k": "article",
