@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-11-30",
  "lang": "en",
  "hub": {
   "ru": "temy",
@@ -163,6 +163,29 @@
   }
  },
  "materials": {
+  "blog-peresmotr-partnerskoj-dogovorennosti-pochemu-partneram-vazhno-dogovoritsya-peredogovoritsya": {
+   "d": "2026-11-30",
+   "k": "article",
+   "f": "article",
+   "l": "ua",
+   "t": [
+    "partnership-agreement",
+    "partner-expectations",
+    "data-and-research"
+   ],
+   "title": "Why should partners agree in advance to review their agreements?",
+   "text": "Not everything can be foreseen, so partners set a date or event in advance for returning to their agreements and re-signing them. In a 2011 experiment, sellers delivered a quality product in 94% of cases at a fixed price and in 75% when the price fell below expectations.",
+   "links": [
+    [
+     "blog",
+     "https://cheremisin.partners/en/blog/reviewing-a-partners-agreement-why-partners-need-to-agree-to-re-agree/"
+    ],
+    [
+     "telegram",
+     "https://t.me/cheremisin_partnership_lab/283"
+    ]
+   ]
+  },
   "blog-dokumenty-est-konflikty-ostayutsya-chto-pokazali-60-let-issledovanij": {
    "d": "2026-11-24",
    "k": "article",
