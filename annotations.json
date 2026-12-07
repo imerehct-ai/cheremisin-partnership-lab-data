@@ -59,6 +59,18 @@
    "ua": "Наскільки довіра визначає економічний успіх?"
   }
  },
+ "blog-hartiya-konstitucziya-ili-dogovor-kak-nazvat-partnerskij-dokument": {
+  "annotation": {
+   "en": "The name sets expectations but does not replace agreements: partners agree first and name the document afterwards. In the GRAC-19 corpus of Ukrainian, the word for contract most often stands next to “to conclude” (741 times), the word for agreement next to “to reach” (432).",
+   "ru": "Название задает ожидания, но договоренностей не заменяет: сначала партнеры договариваются, потом выбирают имя документу. Психолог Дэвид Гейдж назвал свой документ хартией, в семейном бизнесе это конституция или протокол; автор оставляет «партнерский договор».",
+   "ua": "Назва задає очікування, але домовленостей не замінює: спочатку партнери домовляються, потім обирають назву документа. У корпусі української мови ГРАК-19 біля слова «договір» найчастіше стоїть «укласти» (741 раз), біля слова «домовленість» – «досягнути» (432)."
+  },
+  "title": {
+   "en": "What should a partnership document be called: charter, constitution or contract?",
+   "ru": "Как назвать партнерский документ: хартия, конституция или договор?",
+   "ua": "Як назвати партнерський документ: хартія, конституція чи договір?"
+  }
+ },
  "blog-kak-proverit-partnerskoe-soglashenie-pyat-priznakov-slabogo-dokumenta": {
   "annotation": {
    "en": "Five: a standard template signed without discussing scenarios; provisions written as intentions and values; 'we'll go to court' as the plan; no procedure for exit, share valuation or deadlock; one lawyer for both. The first four show what the partners have not agreed on.",
