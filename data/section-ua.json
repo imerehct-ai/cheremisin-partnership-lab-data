@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-07",
  "lang": "ua",
  "hub": {
   "ru": "temy",
@@ -163,6 +163,32 @@
   }
  },
  "materials": {
+  "blog-hartiya-konstitucziya-ili-dogovor-kak-nazvat-partnerskij-dokument": {
+   "d": "2026-12-07",
+   "k": "article",
+   "f": "article",
+   "l": "ua",
+   "t": [
+    "partnership-agreement",
+    "data-and-research"
+   ],
+   "title": "Як назвати партнерський документ: хартія, конституція чи договір?",
+   "text": "Назва задає очікування, але домовленостей не замінює: спочатку партнери домовляються, потім обирають назву документа. У корпусі української мови ГРАК-19 біля слова «договір» найчастіше стоїть «укласти» (741 раз), біля слова «домовленість» – «досягнути» (432).",
+   "links": [
+    [
+     "blog",
+     "https://cheremisin.partners/ua/statti/hartiya-konstitucziya-chi-dogovir-yak-nazvati-partnerskij-dokument/"
+    ],
+    [
+     "linkedin",
+     "https://www.linkedin.com/feed/update/urn:li:activity:7535698889778085888/"
+    ],
+    [
+     "telegram",
+     "https://t.me/cheremisin_partnership_lab/284"
+    ]
+   ]
+  },
   "blog-peresmotr-partnerskoj-dogovorennosti-pochemu-partneram-vazhno-dogovoritsya-peredogovoritsya": {
    "d": "2026-11-30",
    "k": "article",
