@@ -49,7 +49,7 @@ LANGS = L.LANGS
 # У поста-подводки к статье главная ссылка — сама статья; у поста — LinkedIn, иначе Telegram.
 KIND_BY_PLATFORM = (
     ("zenodo", "paper"), ("scientia", "paper"), ("spilnota", "paper"),
-    ("blog", "article"), ("linkedin_article", "article"), ("protocol", "article"),
+    ("blog", "article"), ("linkedin_article", "article"), ("protocol", "article"), ("datumreview", "article"),
     ("linkedin", "post"), ("telegram", "post"), ("youtube", "post"),
 )
 ALLOWED_HOSTS = {
@@ -57,7 +57,10 @@ ALLOWED_HOSTS = {
     "telegram": r"t\.me", "blog": r"cheremisin\.partners", "zenodo": r"(doi\.org|zenodo\.org)",
     "scientia": r"([a-z]+\.)?scientia\.report", "spilnota": r"(www\.)?spilnota\.net\.ua",
     "protocol": r"(www\.)?protocol\.ua", "youtube": r"((www\.)?youtube\.com|youtu\.be)",
+    "datumreview": r"datumreview\.com",
 }
+# Статьи в профессиональных медиа: вместе с научными публикациями идут в блок «Публикации» на главной (поле o).
+MEDIA_PLATFORMS = ("protocol", "datumreview")
 PRIVATE_MARKERS = ("01-indexes", "02-notes", "03-competitors", "04-clients-work", "04-projects", "raw/", ".md", "wiki/")
 BAD_WORDS = re.compile(r"@|#|impressions|охват|лайк|тизер|конспект|teaser|[\U0001F300-\U0001FAFF☀-➿]", re.I)
 CONTACT = re.compile(r"[\w.+-]+@[\w-]+\.\w+|\+?\d[\d ()-]{8,}\d")
@@ -167,6 +170,12 @@ def main():
             check_text(f"{m['id']} annotation.{l}", m.get("annotation", {}).get(l, ""))
             if not m["title"][l].strip().endswith("?"):
                 die(f"{m['id']} title.{l}: заголовок не вопрос")
+        # titles — название статьи на языках издания ({язык: название}, у статьи с версиями на нескольких
+        # языках); by — автор-издание, если владелец не автор, а участник (Datum Review, решение владельца 15.12.2026)
+        for l, t in (m.get("titles") or {}).items():
+            check_text(f"{m['id']} titles.{l}", t)
+        if "by" in m:
+            check_text(f"{m['id']} by", m["by"])
         links = material_links(m)
         kind, primary = kind_of(m)
         materials.append({**m, "_links": links, "_kind": kind, "_primary": primary})
@@ -265,8 +274,13 @@ def main():
             "d": m["date"], "k": m["_kind"], "f": m["format"], "l": m["lang"], "t": m["topics"],
             "title": m["title"][l].strip(), "text": m["annotation"][l].strip(),
             "links": [[p, link_for(u, l)] for p, u in m["_links"]],
-            # o — оригинальное название научной публикации (для строки «Научные публикации» на главной, S17b)
-            **({"o": m["title"]["src"].strip()} if (m["_kind"] == "paper" or m["_primary"] == "protocol") and m["title"].get("src") else {}),
+            # o — оригинальное название публикации (для блока «Публикации» на главной, S17b); у статьи с версией
+            # на языке раздела — название этой версии, а ol — её язык (метка языка в блоке «Публикации»)
+            **({"o": (m.get("titles") or {}).get(l, m["title"]["src"]).strip()}
+               if (m["_kind"] == "paper" or m["_primary"] in MEDIA_PLATFORMS) and m["title"].get("src") else {}),
+            **({"ol": l} if l in (m.get("titles") or {}) else {}),
+            # by — автор-издание: владелец не автор, а участник (подпись «за моєю участю», автор в разметке)
+            **({"by": m["by"].strip()} if m.get("by") else {}),
         } for m in materials},
     } for l in LANGS}
 

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "lang": "ru",
  "hub": {
   "ru": "temy",
@@ -647,6 +647,28 @@
     ]
    ],
    "o": "Agreement Between Partners: Three Layers, Four Functions, and the Limit of Legal Formalization"
+  },
+  "datumreview-cofounder-agreement-stress-test": {
+   "d": "2026-07-30",
+   "k": "article",
+   "f": "article",
+   "l": "en",
+   "t": [
+    "partnership-agreement",
+    "partnership-session",
+    "scenario-planning"
+   ],
+   "title": "Какие восемь решений будущим совладельцам принять до запуска бизнеса?",
+   "text": "Сначала выход и тупик, последнее слово и деньги, затем доли, роли, доступ к информации, поводы пересмотра и сторонние проекты. Каждый пункт записывают как правило с ответственным и поводом вернуться к нему; до запуска около 20 % участников сессий решают не входить в партнерство.",
+   "links": [
+    [
+     "datumreview",
+     "https://datumreview.com/ru/stress-test-partnerskogo-dogovora/"
+    ]
+   ],
+   "o": "Цена отсрочки партнёрских правил",
+   "ol": "ru",
+   "by": "Datum Review"
   },
   "li-7467102244379885568": {
    "d": "2026-06-01",
