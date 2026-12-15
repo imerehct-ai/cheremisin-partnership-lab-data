@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "lang": "ua",
  "hub": {
   "ru": "temy",
@@ -647,6 +647,28 @@
     ]
    ],
    "o": "Agreement Between Partners: Three Layers, Four Functions, and the Limit of Legal Formalization"
+  },
+  "datumreview-cofounder-agreement-stress-test": {
+   "d": "2026-07-30",
+   "k": "article",
+   "f": "article",
+   "l": "en",
+   "t": [
+    "partnership-agreement",
+    "partnership-session",
+    "scenario-planning"
+   ],
+   "title": "Які вісім рішень майбутнім співвласникам ухвалити до запуску бізнесу?",
+   "text": "Спершу вихід і глухий кут, останнє слово та гроші, далі частки, ролі, доступ до інформації, приводи для перегляду й сторонні проєкти. Кожен пункт стає правилом з відповідальним і приводом повернутися до нього; до запуску близько 20 % учасників сесій не входять у партнерство.",
+   "links": [
+    [
+     "datumreview",
+     "https://datumreview.com/uk/test-partnerskoi-uhody/"
+    ]
+   ],
+   "o": "Ціна відкладання партнерських правил",
+   "ol": "ua",
+   "by": "Datum Review"
   },
   "li-7467102244379885568": {
    "d": "2026-06-01",

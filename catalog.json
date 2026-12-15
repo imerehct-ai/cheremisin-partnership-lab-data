@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "materials": [
   {
    "id": "blog-hartiya-konstitucziya-ili-dogovor-kak-nazvat-partnerskij-dokument",
@@ -599,6 +599,43 @@
     "ru": "Только одну из четырех функций — судебную исполнимость. Препринт разводит договоренность, документ и договор, выделяет три слоя партнерской договоренности (отношенческий, управленческий, юридический) и показывает, почему слово «договор» уводит партнеров к юристу раньше времени.",
     "ua": "Лише одну з чотирьох функцій — судову виконуваність. Препринт розводить домовленість, документ і договір, виділяє три шари партнерської домовленості (реляційний, управлінський, юридичний) і показує, чому слово «договір» веде партнерів до юриста раніше часу."
    }
+  },
+  {
+   "id": "datumreview-cofounder-agreement-stress-test",
+   "date": "2026-07-30",
+   "format": "article",
+   "lang": "en",
+   "links": {
+    "datumreview": {
+     "en": "https://datumreview.com/cofounder-agreement-stress-test/",
+     "ua": "https://datumreview.com/uk/test-partnerskoi-uhody/",
+     "ru": "https://datumreview.com/ru/stress-test-partnerskogo-dogovora/"
+    }
+   },
+   "topics": [
+    "partnership-agreement",
+    "partnership-session",
+    "scenario-planning"
+   ],
+   "topics_source": "manual",
+   "flags": [],
+   "title": {
+    "src": "What delay costs co-founders",
+    "en": "Which eight decisions should co-founders settle before launch?",
+    "ru": "Какие восемь решений будущим совладельцам принять до запуска бизнеса?",
+    "ua": "Які вісім рішень майбутнім співвласникам ухвалити до запуску бізнесу?"
+   },
+   "annotation": {
+    "en": "Start with exit and deadlock, the final say and money, then equity, roles, information access, review triggers and side projects. Each item becomes a rule with an owner and a reason to revisit it; before launch, about 20% of session participants decide not to partner.",
+    "ru": "Сначала выход и тупик, последнее слово и деньги, затем доли, роли, доступ к информации, поводы пересмотра и сторонние проекты. Каждый пункт записывают как правило с ответственным и поводом вернуться к нему; до запуска около 20 % участников сессий решают не входить в партнерство.",
+    "ua": "Спершу вихід і глухий кут, останнє слово та гроші, далі частки, ролі, доступ до інформації, приводи для перегляду й сторонні проєкти. Кожен пункт стає правилом з відповідальним і приводом повернутися до нього; до запуску близько 20 % учасників сесій не входять у партнерство."
+   },
+   "titles": {
+    "en": "What delay costs co-founders",
+    "ua": "Ціна відкладання партнерських правил",
+    "ru": "Цена отсрочки партнёрских правил"
+   },
+   "by": "Datum Review"
   },
   {
    "id": "li-7467102244379885568",

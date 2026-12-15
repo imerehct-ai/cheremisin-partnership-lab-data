@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-15",
  "lang": "en",
  "hub": {
   "ru": "temy",
@@ -647,6 +647,28 @@
     ]
    ],
    "o": "Agreement Between Partners: Three Layers, Four Functions, and the Limit of Legal Formalization"
+  },
+  "datumreview-cofounder-agreement-stress-test": {
+   "d": "2026-07-30",
+   "k": "article",
+   "f": "article",
+   "l": "en",
+   "t": [
+    "partnership-agreement",
+    "partnership-session",
+    "scenario-planning"
+   ],
+   "title": "Which eight decisions should co-founders settle before launch?",
+   "text": "Start with exit and deadlock, the final say and money, then equity, roles, information access, review triggers and side projects. Each item becomes a rule with an owner and a reason to revisit it; before launch, about 20% of session participants decide not to partner.",
+   "links": [
+    [
+     "datumreview",
+     "https://datumreview.com/cofounder-agreement-stress-test/"
+    ]
+   ],
+   "o": "What delay costs co-founders",
+   "ol": "en",
+   "by": "Datum Review"
   },
   "li-7467102244379885568": {
    "d": "2026-06-01",
